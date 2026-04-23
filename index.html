@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Джей-Джей - Сериал</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+
+    <header>
+        <div class="container">
+            <h1 class="logo">ДЖЕЙ-ДЖЕЙ</h1>
+            <p class="tagline">Любительский сериал</p>
+        </div>
+    </header>
+
+    <nav class="tabs">
+        <div class="container">
+            <button class="tab-btn active" data-tab="home">Главная</button>
+            <button class="tab-btn" data-tab="episodes">Серии</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="tab-content active" id="home">
+            <div class="hero">
+                <img src="обложка.png" alt="Обложка сериала" class="cover">
+                <div class="hero-text">
+                    <h2>Добро пожаловать!</h2>
+                    <p>Смотрите наш любительский сериал прямо сейчас</p>
+                    <button class="cta-btn" onclick="switchTab('episodes')">Смотреть серии</button>
+                </div>
+
+                <div class="social-share">
+                    <h3>Поделиться:</h3>
+                    <div class="social-buttons">
+                        <a href="#" class="social-btn vk" onclick="shareVK(); return false;" title="ВКонтакте">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm6.066 13.163c.603.601 1.238 1.167 1.735 1.814.223.29.434.595.574.943.198.494.019.94-.407 1.003h-2.69c-.69.056-1.251-.219-1.733-.701-.403-.403-.778-.826-1.17-1.235-.164-.172-.336-.329-.538-.458-.404-.258-.756-.179-.99.248-.238.432-.291.908-.312 1.387-.029.681-.218.859-.902.891-1.456.069-2.832-.153-4.113-.93-1.128-.684-2.015-1.625-2.807-2.679-1.542-2.053-2.724-4.32-3.772-6.66-.224-.501-.063-.77.488-.78.916-.017 1.832-.014 2.748-.002.375.007.627.222.772.572.459 1.108.998 2.168 1.69 3.145.184.26.372.521.638.695.296.194.521.13.67-.21.096-.218.138-.452.162-.687.082-.806.093-1.611-.031-2.411-.075-.478-.359-.787-.836-.867-.244-.041-.208-.12-.09-.242.19-.196.369-.318.727-.318h2.674c.421.083.515.272.572.695l.002 2.967c-.005.165.083.658.382.767.239.083.397-.12.54-.275.646-.703 1.106-1.538 1.517-2.403.182-.383.337-.781.488-1.181.112-.297.287-.443.617-.437l2.854.003c.085 0 .171.001.253.016.478.088.61.309.463.774-.213.674-.61 1.244-1.004 1.814-.423.611-.88 1.201-1.301 1.816-.382.558-.352.838.137 1.314z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-btn telegram" onclick="shareTelegram(); return false;" title="Telegram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.903-1.056-.692-1.653-1.123-2.678-1.799-1.185-.781-.417-1.21.258-1.911.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.139-5.062 3.345-.479.329-.913.489-1.302.481-.428-.009-1.252-.242-1.865-.442-.752-.244-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.831-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635.099-.002.321.023.465.141.121.099.155.232.171.326.016.094.036.308.02.475z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-btn whatsapp" onclick="shareWhatsApp(); return false;" title="WhatsApp">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-btn twitter" onclick="shareTwitter(); return false;" title="Twitter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="episodes">
+            <h2 class="section-title">Выберите серию</h2>
+
+            <div class="episodes-grid">
+                <div class="episode-card" onclick="playEpisode(1)">
+                    <div class="episode-number">01</div>
+                    <h3>Серия 1</h3>
+                    <p class="episode-description">Начало приключений главных героев. Знакомство с персонажами и завязка сюжета.</p>
+                    <div class="episode-stats">
+                        <span class="views-count" id="views-1">👁 0 просмотров</span>
+                    </div>
+                    <div class="play-icon">▶</div>
+                </div>
+
+                <div class="episode-card" onclick="playEpisode(2)">
+                    <div class="episode-number">02</div>
+                    <h3>Серия 2</h3>
+                    <p class="episode-description">Развитие событий. Герои сталкиваются с первыми испытаниями и неожиданными поворотами.</p>
+                    <div class="episode-stats">
+                        <span class="views-count" id="views-2">👁 0 просмотров</span>
+                    </div>
+                    <div class="play-icon">▶</div>
+                </div>
+
+                <div class="episode-card" onclick="playEpisode(3)">
+                    <div class="episode-number">03</div>
+                    <h3>Серия 3</h3>
+                    <p class="episode-description">Кульминация сезона. Все тайны раскрываются, а герои принимают важные решения.</p>
+                    <div class="episode-stats">
+                        <span class="views-count" id="views-3">👁 0 просмотров</span>
+                    </div>
+                    <div class="play-icon">▶</div>
+                </div>
+            </div>
+
+            <div class="comments-section">
+                <h3>Отзывы зрителей</h3>
+                <div class="comment-form">
+                    <input type="text" id="commentName" placeholder="Ваше имя" maxlength="50">
+                    <textarea id="commentText" placeholder="Ваш отзыв о сериале..." maxlength="500"></textarea>
+                    <button class="cta-btn" onclick="addComment()">Оставить отзыв</button>
+                </div>
+                <div class="comments-list" id="commentsList"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Джей-Джей. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
